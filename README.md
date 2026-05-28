@@ -72,15 +72,6 @@
 
 ---
 
-## 📊 GITHUB STATS
-<p align="center">
-
-</p>
-
-</div>
-
----
-
 ## 🤝 Support Me  
 <br>
 <p align="center">
