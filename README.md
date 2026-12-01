@@ -12,38 +12,6 @@
   <img src="https://img.shields.io/github/followers/potterkrubofficial?style=for-the-badge&logo=github&color=00FFFF&labelColor=1A1A1A" alt="Followers" />
 </p>
 
----
-
-## 🪐 ABOUT ME
-
-<table align="center" style="border: 1px solid #30363d; border-radius: 12px; padding: 15px; width: 100%;">
-  <tr>
-    <td align="left" width="50%" style="padding: 15px;">
-      <h3 style="color: #00FFFF;">🎓 Profile</h3>
-      <p><b>• Track:</b> Computer Science (AI Track)</p>
-    </td>
-    <td align="left" width="50%" style="padding: 15px;">
-      <h3 style="color: #FF00FF;">🧠 Current Focus</h3>
-      <p><b>• Tech:</b> Unity Game Dev | AI Systems | Web Tech<br>
-         <b>• Status:</b> <kbd>Working on Classified Projects</kbd> 👀</p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center" style="padding: 15px;">
-      <h3 style="color: #FFFF00;">✨ Vision & Passion</h3>
-      <i>"Blending <b>cyberpunk aesthetics</b> with <b>nature</b> and <b>magic</b> through technology."</i>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <a href="mailto:natchanon.lumnext@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-00FFFF?style=for-the-badge&logo=gmail&logoColor=black"/>
-  </a>
-</p>
-
----
-
 ## ⚡ TECHNOLOGIES
 
 <table align="center" width="100%" style="border-collapse: collapse; border: none;">
