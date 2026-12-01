@@ -12,34 +12,6 @@
   <img src="https://img.shields.io/github/followers/potterkrubofficial?style=for-the-badge&logo=github&color=00FFFF&labelColor=1A1A1A" alt="Followers" />
 </p>
 
-## ⚡ TECHNOLOGIES
-
-<table align="center" width="100%" style="border-collapse: collapse; border: none;">
-  <tr>
-    <td align="center" width="33%"><b>🎨 FRONTEND</b></td>
-    <td align="center" width="33%"><b>🖥️ BACKEND</b></td>
-    <td align="center" width="33%"><b>🗄️ DATABASE</b></td>
-  </tr>
-  <tr>
-    <td align="center" style="border: 1px solid #30363d; padding: 15px;"><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,bootstrap" /></td>
-    <td align="center" style="border: 1px solid #30363d; padding: 15px;"><img src="https://skillicons.dev/icons?i=nodejs,express,firebase,python" /></td>
-    <td align="center" style="border: 1px solid #30363d; padding: 15px;"><img src="https://skillicons.dev/icons?i=mysql,mongodb,postgresql" /></td>
-  </tr>
-</table>
-
-<table align="center" width="100%" style="border-collapse: collapse; border: none;">
-  <tr>
-    <td align="center" width="50%"><b>🎮 GAME & AI</b></td>
-    <td align="center" width="50%"><b>🛠️ TOOLS & DEVOPS</b></td>
-  </tr>
-  <tr>
-    <td align="center" style="border: 1px solid #30363d; padding: 15px;"><img src="https://skillicons.dev/icons?i=unity,unreal,robloxstudio,pytorch,cs,cpp,lua" /></td>
-    <td align="center" style="border: 1px solid #30363d; padding: 15px;"><img src="https://skillicons.dev/icons?i=docker,kubernetes,github,vscode,figma,blender,notion" /></td>
-  </tr>
-</table>
-
----
-
 ## 🤝 Support Me  
 <br>
 <p align="center">
